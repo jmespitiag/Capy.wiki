@@ -1,5 +1,0 @@
-> # Requirements: 
-* Take vocational test
-* 
-
-
