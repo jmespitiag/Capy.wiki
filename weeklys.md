@@ -14,6 +14,8 @@ We don't really know how to start making and AI
 Make the sprint planning and divide topics to study
 
 
+
+
 ### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
@@ -26,6 +28,8 @@ We don't really know how to start making and AI
 **- What have you planned for this week?**
 
 Make the sprint planning and divide topics to study
+
+
 
 
 ### Daniel Stiven Betancur Rodríguez
