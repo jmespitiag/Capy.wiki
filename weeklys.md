@@ -49,3 +49,22 @@ We don't really know how to start making and AI
 **- What have you planned for this week?**
 
 Make the sprint planning and divide topics to study
+
+> # Week 3:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I'm currently working on the domain model
+
+**- Are you facing any problem or issues?**
+
+Yes, when we talk about an IA the process is way different from other kind of software, so the documentation and information are kind of diferent
+
+**- What have you planned for this week?**
+
+We have to dedicate more time to the deliverable, start developing and learning about IA.
+
+
+***
