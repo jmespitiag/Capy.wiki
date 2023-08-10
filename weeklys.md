@@ -66,5 +66,19 @@ Yes, when we talk about an IA the process is way different from other kind of so
 
 We have to dedicate more time to the deliverable, start developing and learning about IA.
 
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+I did a lot of information gathering, also I practiced some exercices for IA
+
+**- Are you facing any problem or issues?**
+
+We need to start coding as soon as posible, we're running out of time
+
+**- What have you planned for this week?**
+
+Start Codign and make a good Demo, with decent visuals 
+
 
 ***
