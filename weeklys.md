@@ -81,4 +81,19 @@ We need to start coding as soon as posible, we're running out of time
 Start Codign and make a good Demo, with decent visuals 
 
 
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+I organized workspace and did information gathering
+
+**- Are you facing any problem or issues?**
+
+My computer broke down
+
+**- What have you planned for this week?**
+
+make the pitch elevator and make the page design
+
+
 ***
