@@ -1,5 +1,30 @@
-# Introduction
+# 1. Introduction
 ## 1.1 Purpose
 The purpose of this application is to enrich the university experience by providing the tools, study techniques and support necessary for students to face the academic, personal and professional challenges of their university career with confidence and success.
 
 ## 1.2 Scope
+The envisioned software suite reshapes the educational journey for current and aspiring university students. At its core, an advanced ChatBot merges emotional support, academic counsel, vocational insights, and organization tools, seamlessly woven into a comprehensive platform. This dynamic companion provides empathetic responses, bespoke guidance on academic and career paths, streamlined task management, and nuanced insights from vocational assessments. Complementing this, a Vocational Test empowers potential students to navigate career options, accompanied by an array of Academic Tools such as a dynamic Schedule Manager, precise GPA Calculator, interactive Discussion Forums, strategic Reminders, such as others. This integrated ecosystem propels academic excellence, fosters emotional well-being, fuels collaborative learning, and empowers students to make informed decisions, all while staying adaptive through iterative stakeholder engagement to ensure ongoing relevance in the evolving education landscape.
+
+## 1.3 Product Overview
+### 1.3.1. Product perspective
+### 1.3.2 Product functions
+-Personalized Study Techniques:
+Offer a range of tailored study techniques based on individual learning styles, helping students absorb information more effectively and improve retention.
+
+-Time Management Tools:
+Provide tools to create personalized study schedules, set reminders, and manage assignments, assisting students in optimizing their time for academics and other activities.
+
+-Career Guidance:
+Offer comprehensive career assessment tools, information about different career paths, and guidance to help students make informed decisions about their professional future.
+
+-Academic Performance Tracking:
+Allow students to track their grades, attendance, and progress across various courses, helping them identify areas of improvement and celebrate successes.
+
+### 1.3.3 User characteristics
+### 1.3.4 Limitations
+## 1.4 Definitions
+## 2. References
+## 3. Specific requirements
+## 4. Video
+
+
