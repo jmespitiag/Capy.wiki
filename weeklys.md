@@ -97,3 +97,50 @@ make the pitch elevator and make the page design
 
 
 ***
+
+> # Week 4:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I completed the high level diagram and the delivery 1
+
+**- Are you facing any problem or issues?**
+
+Yes, definitivily. I am having troubles with the implementation of a chatbot with IA.
+
+**- What have you planned for this week?**
+
+Keep trying to develop the chatbot
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+I did the frontend of the delivery 1
+
+**- Are you facing any problem or issues?**
+
+Yes, sometimes bootstrap and Django may be strange, so I am facing learning it too
+
+**- What have you planned for this week?**
+
+We have to focus in the main functions of the app. Try to solve the issues we are having. 
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
+
+
+***
