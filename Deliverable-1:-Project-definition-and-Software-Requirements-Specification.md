@@ -21,9 +21,31 @@ Offer comprehensive career assessment tools, information about different career 
 Allow students to track their grades, attendance, and progress across various courses, helping them identify areas of improvement and celebrate successes.
 
 ### 1.3.3 User characteristics
+-Educational Level:
+Users consist primarily of university students and prospective students. Their educational backgrounds vary from high school graduates entering their first year of university to those pursuing advanced degrees. The software system must cater to this spectrum, providing resources suitable for different academic levels.
+
+-Experience with Technology:
+Users may have varying levels of familiarity with technology. Some might be tech-savvy and comfortable navigating digital platforms, while others may have limited exposure and require more intuitive user interfaces and straightforward navigation.
+
+-Age Range:
+Users can span a wide age range, from recent high school graduates in their late teens to mature individuals returning to education for career advancement. Design considerations should cater to this age diversity.
+
 ### 1.3.4 Limitations
 ## 1.4 Definitions
+-ChatBot
+A chatbot is a computer program that uses artificial intelligence(AI) and natural language processing(NLP) to understand customer questions and automate responses to them, simulating human conversation
+
+-artificial intelligence(AI)
+Artificial intelligence leverages computers and machines to mimic the problem-solving and decision-making capabilities of the human mind
+
+-Natural lenguage processing(NLP)
+refers to the branch of computer science—and more specifically, the branch of artificial intelligence or AI—concerned with giving computers the ability to understand text and spoken words in much the same way human beings can.
+
 ## 2. References
+https://openai.com/
+https://www.ibm.com/
+https://www.w3schools.com/
+
 ## 3. Specific requirements
 ## 4. Video
 
