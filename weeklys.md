@@ -165,11 +165,17 @@ Finish the development of the vocational test
 
 **- What work did you complete last week?**
 
+I started getting better the vocational test and searching more variables for the functionality.
+
 
 **- Are you facing any problem or issues?**
 
+A little, it's complicate find a good vocational test for all the people
+
 
 **- What have you planned for this week?**
+
+Make the whole functionality of Vocational test
 
 
 
@@ -177,7 +183,7 @@ Finish the development of the vocational test
 
 **- What work did you complete last week?**
 
-
+ 
 
 **- Are you facing any problem or issues?**
 
