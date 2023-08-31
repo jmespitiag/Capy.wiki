@@ -26,7 +26,6 @@
 * Take vocational test
 * Chat
 * Show pet
-* Implement machine learning
 * Limit answers
 * Embed other AI
 
@@ -52,6 +51,7 @@
 * Detect voice
 * Create forum
 * Search study groups
+* Implement machine learning
 
 
 
