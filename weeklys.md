@@ -191,3 +191,49 @@ Make the whole functionality of Vocational test
 
 **- What have you planned for this week?**
 
+
+***
+
+
+> # Week 5:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+We finished the vocational test.
+
+**- Are you facing any problem or issues?**
+
+Not with the actual issues.
+
+**- What have you planned for this week?**
+
+Start the development of the diagrams of the deliverable 2.
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
+
+
