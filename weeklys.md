@@ -145,3 +145,43 @@ We have to focus in the main functions of the app. Try to solve the issues we ar
 
 ***
 
+> # Week 5:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I was working on gathering information about the vocational test
+
+**- Are you facing any problem or issues?**
+
+The implementation of an AI chatbot still with issues
+
+**- What have you planned for this week?**
+
+Finish the development of the vocational test
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
