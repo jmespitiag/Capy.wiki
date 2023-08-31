@@ -8,8 +8,6 @@
 
 
 
-
-
 # Data Model
 
 ![](blob:https://web.whatsapp.com/c84aab55-737d-47aa-98d8-89d102cef085)
