@@ -28,30 +28,30 @@
 * Show pet
 * Implement machine learning
 * Limit answers
+* Embed other AI
 
 > # Should have
 
 * Create schedule
 * Send reminder
-* Manage profile
-* Show progress
 * Recommend study techniques and habits
-* Create forum
 * manage scores
+* Give advices about mental health
 
 > # Could have
 
+* Show progress
 * Suggest activities 
-* Detect voice
 * Send notifications
 * Show colleges
-* Give advices avour mental health
-* Search study groups
+* Manage profile
 * Manage messages
 
 > # Won't have
 
-* Embed other AI
+* Detect voice
+* Create forum
+* Search study groups
 
 
 
