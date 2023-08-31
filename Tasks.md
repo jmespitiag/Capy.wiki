@@ -1,14 +1,15 @@
-# Deployment model
 
-![](blob:https://web.whatsapp.com/b27707d6-3fe9-43cf-ab8a-a5e8e9637a81)
+# [Deployement Model](https://web.whatsapp.com/b27707d6-3fe9-43cf-ab8a-a5e8e9637a81)
 
-
-
+![](https://web.whatsapp.com/b27707d6-3fe9-43cf-ab8a-a5e8e9637a81)
 
 
 
 
-# Data Model
+
+
+
+# [Data Model](blob:https://web.whatsapp.com/c84aab55-737d-47aa-98d8-89d102cef085)
 
 ![](blob:https://web.whatsapp.com/c84aab55-737d-47aa-98d8-89d102cef085)
 
