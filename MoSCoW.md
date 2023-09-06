@@ -4,7 +4,6 @@
 * Suggest activities
 * Embed other AI
 * Chat
-* Send reminder
 * Detect voice
 * Show pet
 * Manage profile
@@ -52,7 +51,7 @@
 * Create forum
 * Search study groups
 * Implement machine learning
-
+* Send reminder
 
 
 
