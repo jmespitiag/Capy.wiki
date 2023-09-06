@@ -9,6 +9,7 @@
 * Manage profile
 * Send notifications
 * Implement machine learning
+* Send reminder
 * Show progress
 * Show colleges
 * Limit answers
@@ -31,7 +32,6 @@
 > # Should have
 
 * Create schedule
-* Send reminder
 * Recommend study techniques and habits
 * manage scores
 * Give advices about mental health
@@ -40,7 +40,6 @@
 
 * Show progress
 * Suggest activities 
-* Send notifications
 * Show colleges
 * Manage profile
 * Manage messages
@@ -52,7 +51,7 @@
 * Search study groups
 * Implement machine learning
 * Send reminder
-
+* Send notifications
 
 
 
