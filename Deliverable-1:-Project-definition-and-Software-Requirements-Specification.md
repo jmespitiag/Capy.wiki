@@ -48,10 +48,10 @@ https://www.w3schools.com/
 
 ## 3. Specific requirements
 
-**RF1:**If a user select the option "I WANT TO STUDY" the system shall take the user's vacational test
-**RF2:**If user asks the chatBot to create schedule the system should create and save it in user's profile
-**RF3:**If a user asks the chatBot to suggest some activities to do, the chatBot should suggest some activities based on user profile
-**RF4:**If user sends a prompt to chatBot the system shall response within a context
+*RF1:*If a user select the option "I WANT TO STUDY" the system shall take the user's vacational test
+*RF2:*If user asks the chatBot to create schedule the system should create and save it in user's profile
+*RF3:*If a user asks the chatBot to suggest some activities to do, the chatBot should suggest some activities based on user profile
+*RF4:*If user sends a prompt to chatBot the system shall response within a context
 **RF5:**If user access to profile section the system should be able to modify his profile.
 **RF6:**When user finishes vocational test the system should show some colleges acording the result
 **RF7:**When user make a prompt out of the chatBot knowlege the chatBot shall send an alert that informs the limit of answers
