@@ -1,8 +1,7 @@
 
 # [Deployement Model](https://web.whatsapp.com/b27707d6-3fe9-43cf-ab8a-a5e8e9637a81)
 
-![](https://web.whatsapp.com/b27707d6-3fe9-43cf-ab8a-a5e8e9637a81)
-
+![](https://postimg.cc/4KCH3n9Y)
 
 
 
