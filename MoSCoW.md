@@ -38,7 +38,6 @@
 
 > # Could have
 
-* Show progress
 * Suggest activities 
 * Show colleges
 * Manage profile
