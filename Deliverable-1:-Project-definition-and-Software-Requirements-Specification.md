@@ -48,27 +48,27 @@ https://www.w3schools.com/
 
 ## 3. Specific requirements
 
--RF1:If a user select the option "I WANT TO STUDY" the system shall take the user's vacational test
+-RF1: Provide the user with the ability to take a vocational test when selecting the option "I WANT TO STUDY."
 
--RF2:If user asks the chatBot to create schedule the system should create and save it in user's profile
+-RF2: Provide the user with the ability to create and save a schedule in their profile when they ask the chatBot to do so.
 
--RF3:If a user asks the chatBot to suggest some activities to do, the chatBot should suggest some activities based on user profile
+-RF3: Provide the user with the ability to receive activity suggestions based on their user profile when they ask the chatBot for suggestions on things to do.
 
--RF4:If user sends a prompt to chatBot the system shall response within a context
+-RF4: Provide the user with the ability to receive a response from the chatBot within a relevant context when they send a prompt.
 
--RF5:If user access to profile section the system should be able to modify his profile.
+-RF5: Provide the user with the ability to modify their profile when accessing the profile section.
 
--RF6:When user finishes vocational test the system should show some colleges acording the result
+-RF6: Provide the user with the ability to view a list of colleges based on their vocational test results after completing the test.
 
--RF7:When user make a prompt out of the chatBot knowlege the chatBot shall send an alert that informs the limit of answers
+-RF7: Provide the user with the ability to receive an alert when asking the chatBot questions outside of its knowledge limit.
 
--RF8:If the user ask the chatBot to some study methods the chatBot should recommend some to the user
+-RF8: Provide the user with the ability to receive recommendations for study methods when they ask the chatBot for study tips.
 
--RF9:If the user ask the chatBot to some mental health help the chatBot should give some to the user
+-RF9: Provide the user with the ability to receive assistance related to mental health when they ask the chatBot for help in this area.
 
--RF10:When the user enters to the chat the systmen shall show the whole before conversation
+-RF10: Provide the user with the ability to view the entire previous conversation when they enter the chat.
 
--RNF1:While the user uses the app the system should show the Capy pet
+-RNF1: While the user uses the app the system should show the Capy pet
 
 -RNF2:The system should save the information and messages of all the users
 
