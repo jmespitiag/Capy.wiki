@@ -69,10 +69,37 @@ https://www.w3schools.com/
 
 -RF10: Provide the user with the ability to view the entire previous conversation when they enter the chat.
 
--RNF1: While the user uses the app the system should show the Capy pet
 
--RNF2:The system should save the information and messages of all the users
+### Usability requirements
+
+-UR1: Users must have the ability to customize their profiles, including interface preferences, notifications, and privacy settings.
+
+-UR2: Navigation elements and menu structures should remain consistent across all sections of the application to enhance user familiarity.
+
+-UR3: Users should have the ability to provide feedback on the system's usability and report issues or suggestions for improvement.
+
+-UR4: The system must be compatible with the main web browsers, including Chrome, Firefox, Safari and Edge, in their most recent versions.
+
+### Performance requirements
+
+-PR1: The system should be scalable to handle an anticipated increase in workload in the future without significant degradation in performance.
+
+-PR2: The system should respond to complex queries or data-intensive operations within an acceptable time frame, not exceeding 7 seconds.
+
+-PR3: The system must maintain acceptable performance even when users access from low-speed networks or mobile connections
+
+-PR4: The system must be able to handle errors, displaying clear error messages and offering solutions or next steps.
+
+-PR5: 
+
+### Logical database requirements
+
+-LDR1: User data retention must adhere to applicable data retention policies and privacy regulations.
+
+-LDR2: Define clear data ownership and access control policies to restrict data access to authorized personnel only.
+
 
 ## 4. Video
+https://www.youtube.com/watch?v=S27W3ywALTw
 
 
