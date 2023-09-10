@@ -47,6 +47,7 @@ https://www.ibm.com/
 https://www.w3schools.com/
 
 ## 3. Specific requirements
+### Functional requierements
 
 -RF1: Provide the user with the ability to take a vocational test when selecting the option "I WANT TO STUDY."
 
