@@ -4,6 +4,7 @@
 ![Deliverable Diagram](https://github.com/jmespitiag/Capy/assets/103962485/8fccbe0a-be2e-4835-8b88-71d372d4e773)
 
 ## 1.2 Component Diagram
+![component diagram](https://github.com/jmespitiag/Capy/assets/103962485/67e74422-36ee-46e5-b370-5ada24cff57b)
 
 
 ## 1.3 Data Model
