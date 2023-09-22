@@ -215,11 +215,15 @@ Start the development of the diagrams of the deliverable 2.
 
 **- What work did you complete last week?**
 
+Started to improve the page views acording to the mockups
 
 **- Are you facing any problem or issues?**
 
+Not really 
 
 **- What have you planned for this week?**
+
+End developing the views and start to work in data persistence for the chat and the vocational test
 
 
 
@@ -256,11 +260,17 @@ Start the development of the diagrams of the deliverable 2.
 
 **- What work did you complete last week?**
 
+Almost the whole views of the page acording to the mockups
+
 
 **- Are you facing any problem or issues?**
 
+I need to find a way to perform the data persistence with some user id
+
 
 **- What have you planned for this week?**
+
+Make a solution for the data persistence
 
 
 
@@ -297,11 +307,18 @@ Start the development of the diagrams of the deliverable 2.
 
 **- What work did you complete last week?**
 
+I made a provisional Login for the app can save the information of an specific user
+
 
 **- Are you facing any problem or issues?**
 
+I think it's because I need to correct the verifications of the views, because the persistence sometimes doesn't work
+
+
 
 **- What have you planned for this week?**
+
+Fix these problems and end this funcionality
 
 
 
@@ -338,11 +355,19 @@ Start the development of the diagrams of the deliverable 2.
 
 **- What work did you complete last week?**
 
+The data persistence of the chat and the vocational test with the provisional Login
+
 
 **- Are you facing any problem or issues?**
 
+Not really in this current week
+
 
 **- What have you planned for this week?**
+
+Polish the sprint 2 app and start to gather info for improve and make new functionalities
+
+
 
 
 
