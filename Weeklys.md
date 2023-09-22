@@ -201,15 +201,15 @@ Make the whole functionality of Vocational test
 
 **- What work did you complete last week?**
 
-We finished the vocational test.
+I did the mockup
 
 **- Are you facing any problem or issues?**
 
-Not with the actual issues.
+Sometimes is complicated to have imagination
 
 **- What have you planned for this week?**
 
-Start the development of the diagrams of the deliverable 2.
+Start the development of the chatbot
 
 ### Juan Martín Espitia González
 
@@ -246,15 +246,15 @@ End developing the views and start to work in data persistence for the chat and 
 
 **- What work did you complete last week?**
 
-We finished the vocational test.
+I am currentlly working on the chatbot
 
 **- Are you facing any problem or issues?**
 
-Not with the actual issues.
+I don't know how to deal with my hardware. It's not speed enough
 
 **- What have you planned for this week?**
 
-Start the development of the diagrams of the deliverable 2.
+Continue the development of the chatbot
 
 ### Juan Martín Espitia González
 
@@ -293,15 +293,15 @@ Make a solution for the data persistence
 
 **- What work did you complete last week?**
 
-We finished the vocational test.
+I finished the chatbot. It has to be now displayed in the frontend
 
 **- Are you facing any problem or issues?**
 
-Not with the actual issues.
+I don't know Javascript
 
 **- What have you planned for this week?**
 
-Start the development of the diagrams of the deliverable 2.
+Deploy the chat usage in the web page
 
 ### Juan Martín Espitia González
 
@@ -341,15 +341,63 @@ Fix these problems and end this funcionality
 
 **- What work did you complete last week?**
 
-We finished the vocational test.
+I finished the chatbot in the frontend view
 
 **- Are you facing any problem or issues?**
 
-Not with the actual issues.
+I have to investigate how to link a chat within a user in the context application.
 
 **- What have you planned for this week?**
 
-Start the development of the diagrams of the deliverable 2.
+Start the persistence data of the chats storage
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+The data persistence of the chat and the vocational test with the provisional Login
+
+
+**- Are you facing any problem or issues?**
+
+Not really in this current week
+
+
+**- What have you planned for this week?**
+
+Polish the sprint 2 app and start to gather info for improve and make new functionalities
+
+
+
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
+> # Week 10:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I finished the whole functionality of the chatbot
+
+**- Are you facing any problem or issues?**
+
+No, no actual issues
+
+**- What have you planned for this week?**
+
+Do the sprint review and plan the next sprint
 
 ### Juan Martín Espitia González
 
