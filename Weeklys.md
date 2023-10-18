@@ -431,6 +431,87 @@ Polish the sprint 2 app and start to gather info for improve and make new functi
 
 **- What have you planned for this week?**
 
+> # Week 11:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I changed the model and the way we use the chatbot. Now we use the api of openai for the functionality of the chat
+
+**- Are you facing any problem or issues?**
+
+Solve how we can use the api within the context of a final user
+
+**- What have you planned for this week?**
+
+Now I need to be concentrated in the functionality that is on my own.
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
+
+> # Week 11:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+I completed the requirement of suggest study methods
+
+**- Are you facing any problem or issues?**
+
+I had the problem of not really know how Jquery works. But it is solved
+
+**- What have you planned for this week?**
+
+Finish the deliverable for next week, starting by refining my diagrams, The deployment one and the data one
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+
+### Daniel Stiven Betancur Rodriguez
+
+**- What work did you complete last week?**
+
+
+
+**- Are you facing any problem or issues?**
+
+
+
+**- What have you planned for this week?**
+
 
 
 
