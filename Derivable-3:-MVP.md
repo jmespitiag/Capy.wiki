@@ -20,7 +20,7 @@
 
 ## Slogan
 
-_'Para adelante y con perrenque'_
+**_'Para adelante y con perrenque'_**
 
 Let's move foward and with 'Perrenque' 
 
