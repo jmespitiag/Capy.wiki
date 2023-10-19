@@ -24,13 +24,13 @@ _Para adelante y con perrenque_
 
 ##Colors
 
- Dark: Beige #806b39 
- Beige: #dbb973 
- Ligth Green: #0fae13 
- Purple #7c1094 
- Dark Gray: #40444d 
- White: #FFFFFF
- Black: #000000
+ * Dark: Beige #806b39 
+ * Beige: #dbb973 
+ * Ligth Green: #0fae13 
+ * Purple #7c1094 
+ * Dark Gray: #40444d 
+ * White: #FFFFFF
+ * Black: #000000
 
 ![](https://i.ibb.co/kG83j8Q/Whats-App-Image-2023-10-19-at-10-16-10.jpg)
 
