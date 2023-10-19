@@ -20,9 +20,17 @@
 
 ## Slogan
 
-_Para adelante y con perrenque_
+_'Para adelante y con perrenque'_
+
+Let's move foward and with 'Perrenque' 
+
+Perrenque it's a Colombian word that's means like with attitude or flow.
+
+
 
 ## Colors
+
+These colors represents Capy pet color, also we have some ones that inspire trust ans success!
 
  * Dark: Beige #806b39 
  * Beige: #dbb973 
