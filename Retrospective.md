@@ -36,7 +36,7 @@ This deriverble was really hard. We faced hard times in the team that caused the
 
 ### Juan Martin Espitia
 
-I did the schedule tool and helped terminate all diagrams. I loved this Sprint, and i think we are really getting closer to our final product.
+I did the schedule tool and helped terminate all diagrams. I loved this Sprint, and i think we are really getting closer to our final product. We should continue with our workfloww, also starting to organize better project management.
 
 
 ### David Alejandro Blandon
