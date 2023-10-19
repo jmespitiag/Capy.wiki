@@ -11,6 +11,7 @@ I thing we need to specify better the vocational functionality, maybe with the p
 
 ### David Alejandro Blandon
 
+***
 
 # Deliverable 2
 
@@ -20,8 +21,24 @@ We did a really better pitch. Our presentation was also really gratificant. Also
 
 ### Juan Martin Espitia
 
-I did the vocational test. Has hard finding some backup for it, but in the moment we founded some all was fixed and we were ble to finish it in the best way
+I did the vocational test. Has hard finding some backup for it, but in the moment we founded some all was fixed and we were ble to finish it in the best way. Also i made a povicional login form the data management.
 
 
 ### David Alejandro Blandon
+
+***
+
+# Deliverable 3
+
+## General
+
+This deriverble was really hard. We faced hard times in the team that caused the Calculate average requerimient not being made. Despite, we were able to implement almost all requerimients, letting us Sprint 4 for terminate the other requerimients and polish the arledy maked ones. Also our presentation was really really great.
+
+### Juan Martin Espitia
+
+I did the schedule tool and helped terminate all diagrams. I loved this Sprint, and i think we are really getting closer to our final product.
+
+
+### David Alejandro Blandon
+
  
