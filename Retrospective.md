@@ -8,7 +8,6 @@ We did a really good Presenntation in general aspects. However, we got a review 
 
 I thing we need to specify better the vocational functionality, maybe with the psychologist help. We need to be prepared in our turn, and practice more the pitch elevator.
 
-### Daniel Stiven Betancur
 
 ### David Alejandro Blandon
 
@@ -17,9 +16,12 @@ I thing we need to specify better the vocational functionality, maybe with the p
 
 ## General
 
+We did a really better pitch. Our presentation was also really gratificant. Also our app is arleady usable with the 2 most important requeriments. We had some hard times, but we did it great
+
 ### Juan Martin Espitia
 
-### Daniel Stiven Betancur
+I did the vocational test. Has hard finding some backup for it, but in the moment we founded some all was fixed and we were ble to finish it in the best way
+
 
 ### David Alejandro Blandon
  
