@@ -383,6 +383,7 @@ Polish the sprint 2 app and start to gather info for improve and make new functi
 
 **- What have you planned for this week?**
 
+
 > # Week 10:
 
 ### David Alejandro Blandon Roman 
@@ -451,11 +452,17 @@ Now I need to be concentrated in the functionality that is on my own.
 
 **- What work did you complete last week?**
 
+Started to reserch how to polish the component diagram and fix some errors
+
 
 **- Are you facing any problem or issues?**
 
+Not really in this week, all calmed.
+
 
 **- What have you planned for this week?**
+
+Create the tools folder for begin with Sprint 3 requiremenst
 
 
 
@@ -492,11 +499,17 @@ Finish the deliverable for next week, starting by refining my diagrams, The depl
 
 **- What work did you complete last week?**
 
+I started the schedule tool and even that we arleady have colors and Isotype, I refine and organice  little it.
+
 
 **- Are you facing any problem or issues?**
 
+I don't really know how to use TimeField in Django models.
+
 
 **- What have you planned for this week?**
+
+Research information for end the schedule and end the component diagram.
 
 
 
