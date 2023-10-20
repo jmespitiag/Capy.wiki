@@ -11,7 +11,7 @@ I thing we need to specify better the vocational functionality, maybe with the p
 
 ### David Alejandro Blandon
 
-***
+We have to move on, during this sprint we did not do a great advance regarding the functionalities, we did a research function but now we have to start with a serious technical development.
 
 # Deliverable 2
 
@@ -26,7 +26,7 @@ I did the vocational test. Has hard finding some backup for it, but in the momen
 
 ### David Alejandro Blandon
 
-***
+I am so happy with the results, if we compare this sprint with the first one we would be able to see the huge advance that we have. The chat, that is one of our key points is not working that good, I'd like to see a better response. We implemented also the use of the colors and the images of a Capybara, I really think that makes the difference.
 
 # Deliverable 3
 
@@ -40,5 +40,8 @@ I did the schedule tool and helped terminate all diagrams. I loved this Sprint, 
 
 
 ### David Alejandro Blandon
+
+We completed two functionalities, now the chatbot requiriment is full developed and we are very happy with the results.
+Now we have to think that we are in the final phase of the application. We have to refinate some functions and some visuals. Also is mandatory think about the data analysis that we have to implement for the next sprint.
 
  
