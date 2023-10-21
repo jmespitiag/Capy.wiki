@@ -34,7 +34,7 @@ Here the [Main Repository](https://github.com/jmespitiag/Capy)
 
 # 4. Video
 
-Here the [Youtube Video](https://youtu.be/Ss6JCQ21_TI)
+Here the [Youtube Video](https://www.youtube.com/watch?v=1uypzx87b4g)
 
 # 5. Project management 
 
