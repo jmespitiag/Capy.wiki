@@ -51,7 +51,5 @@ These colors represents Capy pet color, also we have some ones that inspire trus
 
 # 3. Video
 
-
-
-
+Here the [Youtube Video](https://youtu.be/Ss6JCQ21_TI)
 
