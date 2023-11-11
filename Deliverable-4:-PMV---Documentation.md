@@ -2,8 +2,19 @@
 
 | Requirement Identifier | Requirement | Developed (Yes/No) |
 |-------------|-------------|-------------|
-| Dato 1      | Dato 2      | Dato 3      |
-| Dato 4      | Dato 5      | Dato 6      |
+| RF1      | Take vocational test      | YES      |
+| RF2      | Create schedule      | YES     |
+| RF3      | Suggest activities      | YES     |
+| RF4      | Chat      | YES     |
+| RF5      | Manage profile      | YES     |
+| RF6      | Show collegues      | NO     |
+| RF7      | Limit answers      | YES     |
+| RF8      | Recommend study methods      | YES     |
+| RF9      | Give advices of mental health      | YES     |
+| RF10      | Manage messages      | YES     |
+| RF11      | Show accuracy of the test      | YES     |
+| RNF1      | Show pet      | YES     |
+| RNF2      | Save information      | YES     |
 
 
 
