@@ -42,7 +42,10 @@
 | Comment/Observation | Pissible improvement action | Improvement implementation (YES/NO) |
 |-------------|-------------|-------------|
 | The home page its no differenced by user | make a different routing for each user | YES |
-
+| The pet on the chat is not animated | impelent animmations with Javasprict | NO |
+| The profile button would look better on the up rigth corner, no next to 'herramientas' | Change the button to that position | YES |
+| The vocational test should show also a career | Talk with some professionals for showing an specific result | NO |
+| The option for changing the user type account would look great on the profile | Implement a method for change this type and also choose the area for analytics | YES|
 
 
 
