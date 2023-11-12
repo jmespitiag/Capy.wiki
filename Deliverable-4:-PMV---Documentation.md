@@ -39,7 +39,9 @@
 # 4.  Usability analysis
 
 
-| Comment/Observation | Pissible improvement action | Improvement implementation |
+| Comment/Observation | Pissible improvement action | Improvement implementation (YES/NO) |
+|-------------|-------------|-------------|
+| The home page its no differenced by user | make a different routing for each user | YES |
 
 
 
