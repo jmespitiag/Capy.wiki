@@ -34,11 +34,12 @@
 
 ## 3.3 Deployement View
 
+![](https://i.postimg.cc/J7d7vYJZ/Whats-App-Image-2023-11-12-at-16-15-40.jpg)
 
 # 4.  Usability analysis
 
 
-
+| Comment/Observation | Pissible improvement action | Improvement implementation |
 
 
 
