@@ -432,6 +432,7 @@ Polish the sprint 2 app and start to gather info for improve and make new functi
 
 **- What have you planned for this week?**
 
+
 > # Week 11:
 
 ### David Alejandro Blandon Roman 
@@ -466,64 +467,132 @@ Create the tools folder for begin with Sprint 3 requiremenst
 
 
 
-### Daniel Stiven Betancur Rodriguez
-
-**- What work did you complete last week?**
-
-
-
-**- Are you facing any problem or issues?**
-
-
-
-**- What have you planned for this week?**
-
-
-> # Week 11:
+> # Week 12:
 
 ### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
 
-I completed the requirement of suggest study methods
 
 **- Are you facing any problem or issues?**
 
-I had the problem of not really know how Jquery works. But it is solved
 
 **- What have you planned for this week?**
 
-Finish the deliverable for next week, starting by refining my diagrams, The deployment one and the data one
 
 ### Juan Martín Espitia González
 
 **- What work did you complete last week?**
 
-I started the schedule tool and even that we arleady have colors and Isotype, I refine and organice  little it.
+Research about how to bould the two type accounts
 
 
 **- Are you facing any problem or issues?**
 
-I don't really know how to use TimeField in Django models.
+I founded not problem on the researching
 
 
 **- What have you planned for this week?**
 
-Research information for end the schedule and end the component diagram.
+Start implementing this accounts and the user profile
 
 
+> # Week 13:
 
-### Daniel Stiven Betancur Rodriguez
+### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
 
 
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+I implemented the neccesary logic for the login and the user register.
+
+
+**- Are you facing any problem or issues?**
+
+I had to delete a big part of the models, because we didn't planned that well
+
+
+**- What have you planned for this week?**
+
+Route each user and implement the profile.
+
+
+> # Week 14:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
 
 **- Are you facing any problem or issues?**
 
 
+**- What have you planned for this week?**
+
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+I implemented the user profile logic and the user routing
+
+
+**- Are you facing any problem or issues?**
+
+We need two new variables in Test model for the data analytics, so i'll have to fixed
+
 
 **- What have you planned for this week?**
+
+Add those variables for the analytics.
+
+
+> # Week 15:
+
+### David Alejandro Blandon Roman 
+
+**- What work did you complete last week?**
+
+
+**- Are you facing any problem or issues?**
+
+
+**- What have you planned for this week?**
+
+
+### Juan Martín Espitia González
+
+**- What work did you complete last week?**
+
+I fixed the test model for implementing the data analytics
+
+
+**- Are you facing any problem or issues?**
+
+I did not have issues on past week
+
+
+**- What have you planned for this week?**
+
+Finish the styles of the new app addings.
+
+
+
+
+
+
+
+
 
 
 
