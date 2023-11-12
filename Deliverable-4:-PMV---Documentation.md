@@ -22,5 +22,25 @@
 ![](https://i.postimg.cc/hGJ1859s/Whats-App-Image-2023-11-12-at-15-20-51.jpg)
 
 
+# 3. System design
+
+## 3.1 Data Model
+
+
+## 3.2 Implementation View
+
+![](https://i.postimg.cc/qqpKFbC9/Untitled.png)
+
+
+## 3.3 Deployement View
+
+
+# 4.  Usability analysis
+
+
+
+
+
+
 
 
