@@ -571,12 +571,15 @@ Add those variables for the analytics.
 ### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
+
 I did a couple of points on the deliverable. As the poster and the video
 
 **- Are you facing any problem or issues?**
+
 No, everything alright
 
 **- What have you planned for this week?**
+
 Start with the deployment on Google Cloud
 
 ### Juan Martín Espitia González
