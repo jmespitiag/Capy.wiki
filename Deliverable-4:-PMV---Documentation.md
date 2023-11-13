@@ -47,6 +47,10 @@
 | The vocational test should show also a career | Talk with some professionals for showing an specific result | NO |
 | The option for changing the user type account would look great on the profile | Implement a method for change this type and also choose the area for analytics | YES|
 
+# 5. Video
+
+![](https://www.youtube.com/watch?v=AyuDdE0S8Jo)
+
 
 
 
