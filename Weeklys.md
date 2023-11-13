@@ -473,11 +473,15 @@ Create the tools folder for begin with Sprint 3 requiremenst
 
 **- What work did you complete last week?**
 
+I started working on the tool "Calculate average"
 
 **- Are you facing any problem or issues?**
 
+I don't know how to use Javascript very well
 
 **- What have you planned for this week?**
+
+Finish the requirement
 
 
 ### Juan Martín Espitia González
@@ -503,12 +507,15 @@ Start implementing this accounts and the user profile
 
 **- What work did you complete last week?**
 
+I finished the tool calculate average
 
 **- Are you facing any problem or issues?**
 
+No. I learned how to use JQuery
 
 **- What have you planned for this week?**
 
+Start planning the data analysis
 
 ### Juan Martín Espitia González
 
@@ -532,13 +539,15 @@ Route each user and implement the profile.
 ### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
-
+I finished the data analysis system
 
 **- Are you facing any problem or issues?**
 
+I struggled a lot with Chart.js
 
 **- What have you planned for this week?**
 
+Complete the deliverable
 
 ### Juan Martín Espitia González
 
@@ -562,13 +571,13 @@ Add those variables for the analytics.
 ### David Alejandro Blandon Roman 
 
 **- What work did you complete last week?**
-
+I did a couple of points on the deliverable. As the poster and the video
 
 **- Are you facing any problem or issues?**
-
+No, everything alright
 
 **- What have you planned for this week?**
-
+Start with the deployment on Google Cloud
 
 ### Juan Martín Espitia González
 
