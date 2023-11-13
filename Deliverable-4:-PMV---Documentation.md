@@ -25,7 +25,7 @@
 # 3. System design
 
 ## 3.1 Data Model
-
+![](https://i.ibb.co/jRLW18h/Database-Diagram.png)
 
 ## 3.2 Implementation View
 
